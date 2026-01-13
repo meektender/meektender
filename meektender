@@ -1,0 +1,21 @@
+# Hi, I'm [meektender]! 👋
+
+### 👨‍💻 Smart Contract Developer | Pharos Atlantic Season 3 Builder
+I am a blockchain enthusiast currently focusing on building reliable infrastructure on the **Pharos Atlantic Testnet**. My goal is to contribute to the decentralization and data accuracy of the network through smart contract innovation.
+
+---
+
+### 🛠️ My Current Projects
+- **[Pharos-Atlantic-Oracle](https://github.com/meektender/Pharos-Atlantic-Oracle}:** A manual price oracle built to track PHRS/USDT prices when DEX routers are unavailable. 
+- **Smart Contract Security:** Implementing `onlyOwner` access controls and historical data tracking.
+
+### 🚀 My Tech Stack
+- **Languages:** Solidity 0.8.24, Markdown
+- **Tools:** Remix IDE, Pharoscan, MetaMask, GitHub
+- **Networks:** Pharos Atlantic Testnet (Season 3)
+
+---
+
+### 📫 Connect with Me
+- **Pharoscan:** [Link to your wallet or contract address]
+- **Learning Journey:** Currently mastering historical data arrays and gas optimization.
